@@ -79,12 +79,12 @@
   
   <!-- Animated Background Glow Orbs -->
   <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
-    <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-pink-300/40 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-float-slow"></div>
-    <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-purple-300/40 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-float-slow" style="animation-delay: 2s;"></div>
-    <div class="absolute bottom-[-20%] left-[20%] w-[40rem] h-[40rem] bg-rose-300/30 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-float-slow" style="animation-delay: 4s;"></div>
+    <div class="absolute top-[-10%] left-[-10%] w-64 h-64 md:w-96 md:h-96 bg-pink-300/40 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-float-slow"></div>
+    <div class="absolute top-[20%] right-[-10%] w-64 h-64 md:w-96 md:h-96 bg-purple-300/40 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-float-slow" style="animation-delay: 2s;"></div>
+    <div class="absolute bottom-[-20%] left-[20%] w-[20rem] h-[20rem] md:w-[40rem] md:h-[40rem] bg-rose-300/30 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-float-slow" style="animation-delay: 4s;"></div>
   </div>
 
-  <div id="app-container" class="min-h-screen flex flex-col items-center justify-center p-4 relative overflow-hidden z-10">
+  <div id="app-container" class="min-h-screen flex flex-col items-center justify-center p-4 relative overflow-hidden z-10 w-full">
     
     <!-- Floating Hearts Background -->
     <div id="hearts-container" class="absolute inset-0 pointer-events-none overflow-hidden z-0">
@@ -92,55 +92,55 @@
     </div>
 
     <!-- Screen 1: Question -->
-    <div id="question-screen" class="text-center z-10 glass-card p-10 md:p-16 rounded-[3rem] transition-all duration-700 max-w-2xl w-full mx-4">
+    <div id="question-screen" class="text-center z-10 glass-card p-6 sm:p-10 md:p-16 rounded-[2rem] md:rounded-[3rem] transition-all duration-700 max-w-2xl w-full mx-4">
       
-      <!-- Decorative Elements -->
-      <div class="absolute top-8 left-8 text-3xl animate-pulse">✨</div>
-      <div class="absolute bottom-12 right-10 text-4xl animate-pulse" style="animation-delay: 1s;">💖</div>
+      <!-- Decorative Elements (hidden on smallest screens to avoid clutter) -->
+      <div class="absolute top-6 left-6 text-2xl md:text-3xl animate-pulse hidden sm:block">✨</div>
+      <div class="absolute bottom-8 right-8 text-3xl md:text-4xl animate-pulse hidden sm:block" style="animation-delay: 1s;">💖</div>
 
-      <h1 class="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-purple-500 mb-8 drop-shadow-sm leading-tight tracking-tight">
-        Will you be my girlfriend? <span class="text-pink-500 inline-block animate-bounce">🥺</span>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-rose-500 to-purple-500 mb-6 md:mb-8 drop-shadow-sm leading-tight tracking-tight px-2">
+        Will you be my girlfriend? <span class="text-pink-500 inline-block animate-bounce text-4xl sm:text-5xl md:text-6xl">🥺</span>
       </h1>
       
-      <div class="mb-12 relative inline-block group">
+      <div class="mb-8 md:mb-12 relative inline-block group">
         <div class="absolute inset-0 bg-pink-400 rounded-full blur-2xl opacity-40 animate-pulse-glow group-hover:opacity-60 transition-opacity"></div>
-        <img src="https://media.tenor.com/BbSkyx3DaEgAAAAM/goma-sad.gif" alt="Cute begging" class="relative rounded-[2.5rem] w-72 h-72 object-cover mx-auto shadow-2xl ring-4 ring-white/90 animate-float-slow transform group-hover:scale-105 transition-transform duration-500" />
+        <img src="https://media.tenor.com/BbSkyx3DaEgAAAAM/goma-sad.gif" alt="Cute begging" class="relative rounded-[2rem] md:rounded-[2.5rem] w-56 h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 object-cover mx-auto shadow-2xl ring-4 ring-white/90 animate-float-slow transform group-hover:scale-105 transition-transform duration-500" />
       </div>
 
-      <div class="flex items-center justify-center gap-8 relative h-24 w-full max-w-md mx-auto">
-        <!-- Yes Button: Massive, inviting, and glowing -->
-        <button id="yes-btn" class="px-12 py-4 bg-gradient-to-r from-pink-500 to-rose-500 text-white font-black rounded-full text-2xl shadow-[0_10px_25px_rgba(244,63,94,0.5)] hover:shadow-[0_15px_35px_rgba(244,63,94,0.7)] hover:from-pink-400 hover:to-rose-400 transform hover:scale-110 active:scale-95 z-20 hover:-translate-y-2">
+      <div class="flex items-center justify-center gap-4 sm:gap-6 md:gap-8 relative h-16 sm:h-20 md:h-24 w-full max-w-md mx-auto">
+        <!-- Yes Button -->
+        <button id="yes-btn" class="px-8 py-3 sm:px-10 sm:py-4 md:px-12 md:py-4 bg-gradient-to-r from-pink-500 to-rose-500 text-white font-black rounded-full text-xl sm:text-2xl shadow-[0_10px_25px_rgba(244,63,94,0.5)] hover:shadow-[0_15px_35px_rgba(244,63,94,0.7)] hover:from-pink-400 hover:to-rose-400 transform hover:scale-110 active:scale-95 z-20 hover:-translate-y-1 md:hover:-translate-y-2">
           Yes! 🥰
         </button>
         
-        <!-- No Button: Soft, subtle -->
-        <button id="no-btn" class="px-8 py-3 bg-white/70 hover:bg-white text-gray-500 hover:text-rose-500 font-bold rounded-full text-xl shadow-sm border border-white/80 z-20 transform hover:scale-95">
+        <!-- No Button -->
+        <button id="no-btn" class="px-6 py-2 sm:px-8 sm:py-3 bg-white/70 hover:bg-white text-gray-500 hover:text-rose-500 font-bold rounded-full text-lg sm:text-xl shadow-sm border border-white/80 z-20 transform hover:scale-95">
           No 😢
         </button>
       </div>
     </div>
     
     <!-- Screen 2: Accepted -->
-    <div id="accepted-screen" class="hidden text-center z-10 animate-fade-in glass-card p-12 md:p-20 rounded-[3.5rem] max-w-2xl w-full mx-4">
+    <div id="accepted-screen" class="hidden text-center z-10 animate-fade-in glass-card p-8 sm:p-12 md:p-20 rounded-[2.5rem] md:rounded-[3.5rem] max-w-2xl w-full mx-4">
       
-      <!-- Confetti -->
-      <div class="absolute -top-6 left-12 text-5xl animate-bounce" style="animation-delay: 0.2s;">🎉</div>
-      <div class="absolute top-10 right-12 text-4xl animate-bounce" style="animation-delay: 0.5s;">🎊</div>
+      <!-- Confetti (adjusted for mobile) -->
+      <div class="absolute -top-4 sm:-top-6 left-6 sm:left-12 text-4xl sm:text-5xl animate-bounce" style="animation-delay: 0.2s;">🎉</div>
+      <div class="absolute top-6 sm:top-10 right-6 sm:right-12 text-3xl sm:text-4xl animate-bounce" style="animation-delay: 0.5s;">🎊</div>
 
-      <h1 class="text-6xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-pink-500 to-rose-500 mb-6 drop-shadow-md tracking-tight">
+      <h1 class="text-5xl sm:text-6xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-pink-500 to-rose-500 mb-4 sm:mb-6 drop-shadow-md tracking-tight">
         I knew it! ❤️
       </h1>
       
-      <p class="text-2xl md:text-3xl text-rose-600 font-extrabold mb-10 bg-white/60 inline-block px-8 py-3 rounded-full shadow-sm backdrop-blur-md border border-white/50">
-        You loved me, so now you're my girlfriend! 
+      <p class="text-lg sm:text-2xl md:text-3xl text-rose-600 font-extrabold mb-8 md:mb-10 bg-white/60 inline-block px-6 py-2 md:px-8 md:py-3 rounded-full shadow-sm backdrop-blur-md border border-white/50 max-w-full overflow-hidden text-ellipsis whitespace-nowrap sm:whitespace-normal">
+        so now you're my girlfriend! 
       </p>
       
-      <div class="flex justify-center gap-4 relative inline-block mb-12 group">
+      <div class="flex justify-center gap-4 relative inline-block mb-8 md:mb-12 group">
         <div class="absolute inset-0 bg-rose-400 rounded-full blur-3xl opacity-50 animate-pulse-glow group-hover:opacity-70 transition-opacity"></div>
-        <img src="https://i.pinimg.com/originals/4d/17/e2/4d17e269979827f992f19145d66da913.gif" alt="Happy dance" class="relative rounded-[3rem] w-80 h-80 object-cover shadow-[0_20px_50px_rgba(244,63,94,0.4)] ring-8 ring-white/90 animate-float-fast transform group-hover:scale-105 transition-transform duration-500" />
+        <img src="https://i.pinimg.com/originals/4d/17/e2/4d17e269979827f992f19145d66da913.gif" alt="Happy dance" class="relative rounded-[2rem] md:rounded-[3rem] w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 object-cover shadow-[0_20px_50px_rgba(244,63,94,0.4)] ring-8 ring-white/90 animate-float-fast transform group-hover:scale-105 transition-transform duration-500" />
       </div>
       
-      <div class="text-6xl flex justify-center space-x-8">
+      <div class="text-4xl sm:text-5xl md:text-6xl flex justify-center space-x-4 sm:space-x-8">
         <span class="animate-bounce" style="animation-delay: 0s;">🥰</span>
         <span class="animate-bounce" style="animation-delay: 0.2s;">💖</span>
         <span class="animate-bounce" style="animation-delay: 0.4s;">😍</span>
@@ -160,7 +160,7 @@
 
     // 1. Generate Better Floating Hearts with variety of cute emojis
     const emojis = ['❤️', '💖', '💕', '💗', '🌸', '✨'];
-    for (let i = 0; i < 40; i++) {
+    for (let i = 0; i < 35; i++) {
       const heart = document.createElement('div');
       heart.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
       heart.className = 'absolute text-pink-400/60 animate-heart';
@@ -169,7 +169,7 @@
       const left = Math.random() * 100;
       const animDuration = Math.random() * 8 + 6;
       const animDelay = Math.random() * 8;
-      const fontSize = Math.random() * 20 + 15;
+      const fontSize = Math.random() * 15 + 10; // Slightly smaller hearts for mobile
       
       heart.style.left = `${left}%`;
       heart.style.animationDuration = `${animDuration}s`;
@@ -194,7 +194,7 @@
       const btnWidth = noBtn.offsetWidth;
       const btnHeight = noBtn.offsetHeight;
       
-      const padding = 30; // Keep it further away from edges
+      const padding = 20; // Padding from edge
       const maxLeft = containerRect.width - btnWidth - padding * 2;
       const maxTop = containerRect.height - btnHeight - padding * 2;
       
@@ -219,6 +219,11 @@
 
     // 3. Accept Logic ("Yes" Button)
     yesBtn.addEventListener('click', () => {
+      // CRITICAL FIX: Hide the runaway 'No' button completely so it doesn't 
+      // float above the 'Accepted' screen!
+      noBtn.classList.add('hidden');
+      noBtn.style.display = 'none';
+
       // Smooth hide
       questionScreen.style.opacity = '0';
       questionScreen.style.transform = 'scale(0.85) translateY(20px)';
